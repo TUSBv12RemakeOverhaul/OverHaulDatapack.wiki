@@ -1,1 +1,1 @@
-Welcome to the OverHaulDatapack wiki!
+wikiです。サイドバーから該当項目選んで飛んでね
